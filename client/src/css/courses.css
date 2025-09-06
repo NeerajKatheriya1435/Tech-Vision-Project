@@ -1,0 +1,149 @@
+.courses-container {
+    cursor: pointer;
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* 🔍 Filter & Search */
+.filter-search {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.filter-search input,
+.filter-search select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* ⭐ Popular Courses */
+.popular-courses {
+    margin: 30px 0;
+}
+
+.popular-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.popular-card {
+    background: #fffae6;
+    border: 1px solid #f1c40f;
+    padding: 15px 20px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: transform 0.3s;
+}
+
+.popular-card:hover {
+    transform: scale(1.05);
+}
+
+/* 🗂 All Courses */
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.course-card {
+    background: #fff6f0;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.course-card h2 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    color: #0077b6;
+}
+
+.course-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.course-card li {
+    padding: 5px 0;
+}
+
+/* 📅 Upcoming Batches */
+.upcoming-batches {
+    margin: 40px 0;
+}
+
+.upcoming-batches ul {
+    list-style: none;
+    padding: 0;
+}
+
+.upcoming-batches li {
+    padding: 8px 0;
+    font-weight: 500;
+}
+
+/* ❓ FAQs */
+.faqs details {
+    margin-bottom: 15px;
+    background: #f1f1f1;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.faqs summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.pop-course-heading {
+    margin: 15px 0px;
+}
+
+/* New added */
+.course-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.course-img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.course-desc {
+    font-size: 14px;
+    color: #555;
+    margin-top: 8px;
+    line-height: 1.4;
+}

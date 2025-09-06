@@ -1,0 +1,274 @@
+/* Call to Action */
+
+
+.mainLaout section {
+    position: relative;
+    height: 100vh;
+}
+
+.cta {
+    text-align: center;
+    padding: 70px;
+    background: #e2e7fa;
+    color: #1e1818;
+    margin: 50px 10%;
+}
+
+.cta h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.cta .btn-secondary {
+    display: inline-block;
+    background: #fff;
+    color: #4a6cf7;
+    padding: 12px 24px;
+    /* border-radius: 8px; */
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.cta .btn-secondary:hover {
+    background: #cbcbce;
+}
+
+/* Carousel Banner */
+.carousel-banner {
+    /* margin: 50px auto; */
+    /* width: 80%; */
+    /* border-radius: 12px; */
+    overflow: hidden;
+}
+
+.carousel-banner img {
+    width: 100%;
+    height: 75vh;
+    object-fit: cover;
+    /* border-radius: 12px; */
+}
+
+
+.home-container {
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 10%;
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.hero-content .btn-primary {
+    display: inline-block;
+    background: #4a6cf7;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.hero-content .btn-primary:hover {
+    background: #3954d7;
+}
+
+.hero-image img {
+    border: 1px solid rgb(0, 0, 0);
+    padding: 5px;
+    width: 250px;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Features Section */
+.features {
+    text-align: center;
+    padding: 40px 10%;
+}
+
+.features h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.feature-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h3 {
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+
+/* What We Offer Section */
+.offer {
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.offer h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.offer-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.offer-card h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.offer-card p {
+    color: #555;
+    font-size: 14px;
+}
+
+/* Icons */
+.icon {
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.icon.blue {
+    color: #3b82f6;
+}
+
+.icon.green {
+    color: #22c55e;
+}
+
+.icon.orange {
+    color: #f97316;
+}
+
+.icon.purple {
+    color: #9333ea;
+}
+
+/* Feedback Section */
+.feedback {
+    padding: 40px 10%;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.feedback h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.feedback-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.feedback-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    /* ✅ photo gol banane ke liye */
+    margin: 0 auto 15px auto;
+    border: 2px solid #3b82f6;
+}
+
+.feedback-card p {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.feedback-card h4 {
+    font-weight: 600;
+    color: #222;
+}
+
+.feedback-card p {
+    font-size: 1rem;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.feedback-card h4 {
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* Arrows inside carousel */
+.slick-prev:before,
+.slick-next:before {
+    color: #fff !important;
+    /* arrow ke symbol ka color white kar do */
+    font-size: 20px !important;
+}
+
+/* Banner carousel ke neeche dots thoda neeche le jao */
+.carousel-banner .slick-dots {
+    bottom: -20px;
+}
+
+/* Dots color custom */
+.carousel-banner .slick-dots li button:before {
+    color: #4a6cf7 !important;
+}
