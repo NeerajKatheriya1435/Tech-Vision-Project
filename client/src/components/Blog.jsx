@@ -51,6 +51,7 @@ const Blog = () => {
 
                 {/* 🔍 Search Bar */}
                 <input
+                    id="search"
                     type="text"
                     className="blog-search"
                     placeholder="Search blog..."

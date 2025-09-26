@@ -1,0 +1,6 @@
+<li>Generative AI & Prompt Engineering</li>
+<li>Artificial Intelligence & Machine Learning</li>
+<li>Data Analytics (Excel, SQL, Python, Power BI)</li>
+<li>Cybersecurity & Ethical Hacking</li>
+<li>Full-Stack Web Development (MERN / MEAN)</li>
+<li>Software Development with Python / Java</li>

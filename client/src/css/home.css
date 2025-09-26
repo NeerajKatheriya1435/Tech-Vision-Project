@@ -7,6 +7,7 @@
 }
 
 .cta {
+    border-radius: 5px;
     text-align: center;
     padding: 70px;
     background: #e2e7fa;
@@ -65,9 +66,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 50px 10%;
-    background: #ffffff;
-    border-radius: 12px;
+    padding: 10px 10%;
 }
 
 .hero-content {
@@ -224,14 +223,16 @@
 }
 
 .feedback-card img {
-    width: 80px;
-    height: 80px;
-    object-fit: cover;
+    text-align: center;
+    padding: 1px;
+    width: 110px;
+    height: 110px;
+    /* object-fit: cover; */
     border-radius: 50%;
-    /* ✅ photo gol banane ke liye */
     margin: 0 auto 15px auto;
     border: 2px solid #3b82f6;
 }
+
 
 .feedback-card p {
     font-style: italic;
@@ -271,4 +272,192 @@
 /* Dots color custom */
 .carousel-banner .slick-dots li button:before {
     color: #4a6cf7 !important;
+}
+
+/* New added section after slider */
+/* Highlights Strip */
+.highlights-strip {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 12vh;
+    /* ⬅️ thodi badi height */
+    background: linear-gradient(90deg, #4a6cf7, #6a8ff7);
+    color: #fff;
+    font-weight: 500;
+    padding: 15px 20px;
+}
+
+.highlight-item {
+    display: flex;
+    flex-direction: column;
+    /* ⬅️ icon ke neeche text */
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+}
+
+.highlight-item span {
+    font-size: 0.95rem;
+}
+
+.highlight-icon {
+    color: #fff;
+}
+
+/* Added style for section  */
+.cta {
+    /* background: linear-gradient(135deg, #d8a7c0, #7071a4); */
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    color: #38597a;
+    padding: 24px 10%;
+    text-align: center;
+    border-radius: 16px;
+    margin: 40px auto;
+    max-width: 80%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.cta-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.cta-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn-secondary {
+    display: inline-block;
+    background: #fff;
+    color: #c33764;
+    font-weight: 600;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: #ffebf0;
+    color: #1d2671;
+    transform: scale(1.05);
+}
+
+/* ✅ Responsive Design */
+
+/* Tablet (<=1024px) */
+@media (max-width: 1024px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .hero-image img {
+        width: 200px;
+    }
+
+    .highlights-strip {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .cta-content h2 {
+        font-size: 2rem;
+    }
+
+    .cta-content p {
+        font-size: 1rem;
+    }
+}
+
+/* Mobile (<=768px) */
+@media (max-width: 768px) {
+    .hero {
+        padding: 20px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .hero-image img {
+        width: 180px;
+    }
+
+    .features,
+    .offer,
+    .feedback {
+        padding: 30px 5%;
+    }
+
+    .highlight-item span {
+        font-size: 0.85rem;
+    }
+
+    .cta {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .cta-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .cta-content p {
+        font-size: 0.95rem;
+    }
+}
+
+/* Small Mobile (<=480px) */
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+
+    .hero-image img {
+        width: 150px;
+    }
+
+    .highlight-item span {
+        font-size: 0.8rem;
+    }
+
+    .feature-card,
+    .offer-card,
+    .feedback-card {
+        padding: 15px;
+    }
+
+    .cta-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .cta-content p {
+        font-size: 0.9rem;
+    }
+
+    .btn-secondary {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
 }

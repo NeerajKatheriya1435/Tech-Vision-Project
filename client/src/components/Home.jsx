@@ -7,24 +7,25 @@ import { Link } from 'react-router-dom'
 import Slider from "react-slick";
 import { BookOpen, UserCheck, Clock, Briefcase } from "lucide-react"; // icons
 import Reach from './Reach'
-import MapSection from './MapSection'
+
 
 const Home = () => {
 
   // Carousel 1 (Images)
   const bannerImages = [
-    "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "https://images.unsplash.com/photo-1584949091598-c31daaaa4aa9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "https://images.unsplash.com/photo-1585935238141-240f3e5567fe?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    "images/front-first.jpg",
+    "images/front-second.jpg",
+    "images/front-third.jpg",
+    "images/front-fourth.jpg"
   ];
 
   // Carousel 2 (Feedback)
   const feedbacks = [
-    { image: "https://www.shutterstock.com/image-photo/beautiful-young-indian-woman-student-600nw-2435890489.jpg", name: "Rahul Sharma", feedback: "The courses are very practical and easy to understand!" },
-    { image: "https://static.vecteezy.com/system/resources/previews/051/688/995/non_2x/smiling-young-male-university-student-standing-isolate-on-transparency-background-png.png", name: "Priya Verma", feedback: "Mentors are very supportive and guided me step by step." },
-    { image: "https://i.pinimg.com/736x/d8/55/bc/d855bcc1c7490655075e629f33aad277.jpg", name: "Amit Singh", feedback: "I loved the hands-on projects. Helped me get a job." },
-    { image: "https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTExL3Jhd3BpeGVsb2ZmaWNlMTJfcGhvdG9ncmFwaF9vZl9hX2hhcHB5X3lvdW5nX2luZGlhbl93b21hbl9zdGFuZF8zNmQzMGJkOC01NThmLTRkYTAtOTM1YS00MGRkOWYxZmVhNjYtbTNwamsyeXQucG5n.png", name: "Neha Gupta", feedback: "Best learning experience with real industry insights." },
-    { image: "https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI1LTA2L3Jhd3BpeGVsb2ZmaWNlN19waG90b19vZl95b3VuZ19pbmRpYW5fYm95X2hvbGRpbmdfc3R1ZGVudF9iYWNrcF9mMTgzNzMwYy00ZDdmLTRlNzUtOGE1MC1iZmFkNTI5MjMyYjFfMS5qcGc.jpg", name: "Rohit Yadav", feedback: "Certificates added real value to my resume." }
+    { image: "images/students/std1.jpg", name: "Abhishek Kumar", feedback: "The courses are very practical and easy to understand!" },
+    { image: "images/students/std2.jpg", name: "Amit Verma", feedback: "Mentors are very supportive and guided me step by step." },
+    { image: "images/students/std3.jpg", name: "Priya Singh", feedback: "I loved the hands-on projects. Helped me get a job." },
+    { image: "images/students/std4.jpg", name: "Neha Gupta", feedback: "Best learning experience with real industry insights." },
+    { image: "images/students/std5.jpg", name: "Ujjawal Deval", feedback: "Certificates added real value to my resume." }
   ];
   // Custom Next Arrow
   // Custom Next Arrow (Bottom Center)
@@ -121,7 +122,6 @@ const Home = () => {
   return (
     <>
       <Layout>
-
         {/* Carousel 1 */}
         <section className="carousel-banner" style={{ position: "relative", height: "90vh" }}>
           <Slider {...bannerSettings}>
@@ -132,6 +132,28 @@ const Home = () => {
             ))}
           </Slider>
         </section>
+        {/* Highlights Strip Section */}
+        {/* Highlights Strip Section */}
+        <section className="highlights-strip">
+          <div className="highlight-item">
+            <BookOpen size={32} className="highlight-icon" />
+            <span>Learn The Essential Skills</span>
+          </div>
+          <div className="highlight-item">
+            <UserCheck size={32} className="highlight-icon" />
+            <span>Earn Certificates & Degrees</span>
+          </div>
+          <div className="highlight-item">
+            <Clock size={32} className="highlight-icon" />
+            <span>Get Ready for The Next Career</span>
+          </div>
+          <div className="highlight-item">
+            <Briefcase size={32} className="highlight-icon" />
+            <span>Master at Different Areas</span>
+          </div>
+        </section>
+
+
 
         <div className="home-container">
           {/* Hero Section */}
@@ -153,10 +175,9 @@ const Home = () => {
               />
             </div>
           </section>
-
           {/* Features Section */}
           <section className="features">
-            <h2>Why Choose Us?</h2>
+            <h2 className='underLine-heading'>Why Choose Us?</h2>
             <div className="feature-grid">
               <div className="feature-card">
                 <h3>📚 Expert Mentors</h3>
@@ -172,12 +193,9 @@ const Home = () => {
               </div>
             </div>
           </section>
-
-
-
           {/* What We Offer */}
           <section className="offer">
-            <h2>What We Offer</h2>
+            <h2 className='underLine-heading'>What We Offer</h2>
             <div className="offer-grid">
               <div className="offer-card">
                 <BookOpen size={40} className="icon blue" />
@@ -207,7 +225,7 @@ const Home = () => {
 
           {/* Feedback Carousel */}
           <section className="feedback">
-            <h2>What Our Students Say</h2>
+            <h2 className='underLine-heading'>What Our Students Say</h2>
             <Slider {...feedbackSettings}>
               {feedbacks.map((f, index) => (
                 <div className="feedback-card" key={index}>
@@ -220,16 +238,34 @@ const Home = () => {
           </section>
 
           {/* Call to Action */}
-          <section className="cta">
+          {/* <section className="cta">
             <h2>Ready to Upskill?</h2>
-            <p>Join thousands of learners and accelerate your career growth today.</p>
-            <Link to="/signup" className="btn-secondary">
+            <p>Join thousands of learners and accelerate your career growth today.
+              Gain hands-on experience with real-world projects and industry experts.
+              Unlock new opportunities, build confidence, and stay ahead in the tech world.
+              Your journey to success starts here.</p>
+            <Link to="/contact" className="btn-secondary">
               Get Started
             </Link>
+          </section> */}
+
+          <section className="cta">
+            <div className="cta-content">
+              <h2>🚀 Ready to Upskill?</h2>
+              <p>
+                Join thousands of learners and accelerate your career growth today.
+                Gain hands-on experience with real-world projects and industry experts.
+                Unlock new opportunities, build confidence, and stay ahead in the tech world.
+                Your journey to success starts here — don’t wait for tomorrow!
+              </p>
+              <Link to="/contact" className="btn-secondary">
+                Get Started
+              </Link>
+            </div>
           </section>
+          <hr />
           <Reach />
         </div>
-        <MapSection />
       </Layout>
     </>
   )

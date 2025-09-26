@@ -5,12 +5,6 @@
     margin: auto;
 }
 
-.page-title {
-    text-align: center;
-    font-size: 2.5rem;
-    margin-bottom: 30px;
-    color: #333;
-}
 
 /* 🔍 Filter & Search */
 .filter-search {
@@ -72,6 +66,7 @@
 }
 
 .course-card h2 {
+    text-align: left;
     margin-bottom: 10px;
     font-size: 1.2rem;
     color: #0077b6;
@@ -83,6 +78,7 @@
 }
 
 .course-card li {
+    text-align: left;
     padding: 5px 0;
 }
 
@@ -118,6 +114,11 @@
     margin: 15px 0px;
 }
 
+/* General for all */
+.underLine-heading {
+    text-decoration: underline;
+}
+
 /* New added */
 .course-card {
     background: #fff;
@@ -135,9 +136,8 @@
 }
 
 .course-img {
-    width: 100px;
-    height: 100px;
-    object-fit: contain;
+    width: 250px;
+    height: 225px;
     margin-bottom: 10px;
 }
 

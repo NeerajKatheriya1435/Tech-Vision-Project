@@ -1,60 +1,78 @@
 import React from "react";
 import "../css/header.css";
 import { Link } from "react-router-dom";
+import { FaEnvelope, FaPhoneAlt } from "react-icons/fa";
 
 const courses = [
   {
-    category: "Python Full Stack Development",
+    category: "Programming",
     items: [
-      "HTML, CSS & JavaScript",
-      "Bootstrap & Responsive Design",
-      "Python Basics & Advanced Concepts",
-      "Django / Flask Framework",
-      "REST API Development",
-      "Database (MySQL, PostgreSQL)",
-      "Authentication & Authorization",
-      "Deployment on Cloud (AWS/Heroku)",
+      "C Programming",
+      "C++ Programming",
+      "PHP Programming",
+      "Java Programming",
+      "Advance Java Programming",
+      "Python Programming",
     ],
   },
   {
-    category: "Java Full Stack Development",
+    category: "Software Development",
     items: [
-      "HTML, CSS & JavaScript",
-      "React.js / Angular (Frontend)",
-      "Core Java & Advanced Java",
-      "Spring & Spring Boot",
-      "REST API Development",
-      "Database (MySQL, Oracle, MongoDB)",
-      "Authentication & JWT",
-      "Deployment on Cloud (AWS, Docker)",
+      "React.js / Angular.js / Vue.js",
+      "Web Design & Development",
+      "Data Structures (Java,C++)",
+      "Full Stack Developement - MERN/MEAN",
+      "Full Stack Developement - Java",
+      "Full Stack Developement - Python",
+      "ASP.net with C#",
     ],
   },
   {
-    category: ".NET Framework Web Development",
+    category: "Special Programs",
     items: [
-      "HTML, CSS & JavaScript",
-      "C# Programming",
-      "ASP.NET Core MVC",
-      "Entity Framework (EF)",
-      "REST API Development",
-      "Database (SQL Server)",
-      "Authentication & Identity Management",
-      "Deployment on Azure / IIS",
+      "Machine Learning",
+      "Data Science",
+      "Artifitial Intelligence",
+      "Data Analytics - Power BI / Tableau",
+      "Cyber Security",
+      "DevOps Full Course",
+      "Cloud Computing",
+      "Robotics",
     ],
   },
   {
-    category: "Python Web Development",
+    category: "Creative Courses",
     items: [
-      "HTML, CSS & JavaScript",
-      "Bootstrap / Tailwind CSS",
-      "Python Basics",
-      "Flask / Django Framework",
-      "Database (SQLite, MySQL, PostgreSQL)",
-      "REST API Development",
-      "Authentication & Sessions",
-      "Deployment on Cloud (Heroku, AWS)",
+      "UI / UX Design",
+      "Graphic Desgning",
+      "VFX & Video Editing",
+      "2d & 3d Animation",
+      "Digital Marketing",
     ],
   },
+  {
+    category: "Other Programs",
+    items: [
+      "Advance Excel",
+      "Tally Prime",
+      "Software Testing",
+      "Mobile App Developement",
+      "Ethical Hacking",
+      "BlockChain Developement",
+      "Internet of Things (IoT)",
+      "Aptitude and Reasoning",
+    ],
+  },
+
+  {
+    category: "Employability Skills Development Program",
+    items: [
+      "Office Aumation (MS Word, Excel, Powerpoint)",
+      "Professional Communication",
+      "English Speaking",
+      "Personality Developement",
+    ],
+  }
 ];
 
 const Header = () => {
@@ -84,12 +102,12 @@ const Header = () => {
               <ul className="dropdown-menu">
                 {courses.map((cat, idx) => (
                   <li key={idx} className="submenu">
-                    <span>{cat.category} ▸</span>
+                    <span>{cat.category}</span>
                     <ul className="submenu-items">
                       {cat.items.map((course, i) => (
-                        <li key={i}>
+                        <li key={i} >
                           <Link
-                            to={`/courses/${course.replace(/\s+/g, "-").toLowerCase()}`}
+                            to={`/courses/${encodeURIComponent(cat.category)}`}
                           >
                             {course}
                           </Link>
@@ -108,6 +126,18 @@ const Header = () => {
         </nav>
 
         {/* Login Button */}
+        {/* <div className="email-box"><span>&#9993;</span>: in.techvision@gmail.com &nbsp;&nbsp;&nbsp;&nbsp;☎: (+8542976543)</div> */}
+
+        <div className="email-box">
+          <div className="contact-item">
+            <FaEnvelope style={{ margin: "0px" }} className="icon email-icon" />
+            <span>in.techvision@gmail.com</span>
+          </div>
+          <div className="contact-item">
+            <FaPhoneAlt style={{ margin: "0px" }} className="icon phone-icon" />
+            <span>(+8542976543)</span>
+          </div>
+        </div>
         <button className="btn-login">Login</button>
       </div>
     </header>
